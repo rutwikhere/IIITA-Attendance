@@ -1,16 +1,48 @@
-# iiita_attendance
+# 📌 IIITA Attendance App
 
-A new Flutter project.
+A Flutter-based **attendance management application** designed for classrooms.  
+Professors and Teaching Assistants (TAs) can manage attendance, while students can view their records in real-time.  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 👨‍🏫 **Role-based access**  
+  - Professors can create and manage classes  
+  - Teaching Assistants can take attendance  
+  - Students can view attendance  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- 📋 **Attendance Management**  
+  - Mark attendance for each session  
+  - Track statistics (present/absent % per student)  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- 👥 **People Section**  
+  - View all professors, TAs, and students in a class  
+  - Add Teaching Assistants by email, phone, and name  
+  - Email invites sent to join the class  
+
+- 👤 **Profile Section**  
+  - User info (name, email, role)  
+  - Easy logout & account management  
+
+- 📊 **Statistics Dashboard**  
+  - Visual graphs of attendance trends  
+  - Per-class and per-student insights  
+
+---
+
+
+## 🛠️ Tech Stack
+
+- **Flutter** (Frontend, cross-platform)  
+- **Firebase** (Authentication, Database, Cloud Functions)  
+- **Dart**  
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/rutwikhere/IIITA-Attendance.git
+   cd IIITA-Attendance
